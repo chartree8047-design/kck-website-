@@ -28,3 +28,17 @@ npm run test:sites
 ## สถานะตรวจสอบ
 
 TypeScript/Vite build, runtime integrity และ Sites worker tests 4 รายการผ่านแล้ว แต่การตรวจด้วยเบราว์เซอร์และการเปรียบเทียบหน้าจอยังติดขัดจากระบบ preview upstream connection จึงยังไม่เผยแพร่หรือ merge งานนี้ ดู `design-qa.md` สำหรับข้อจำกัด ห้ามถือว่า build ผ่านเท่ากับตรวจการใช้งานจริงแล้ว
+
+## เส้นทางเผยแพร่และการทดสอบเพิ่มเติม
+
+ค่าเริ่มต้นยังใช้ Sites ที่รากโดเมน หากเตรียม static build สำหรับ GitHub Pages:
+
+```bash
+FIELD_BOOK_BASE=/kck-website-/garden-fieldbook/ npm run build
+```
+
+นำเฉพาะไฟล์ใน `dist/client` ไปวางที่เส้นทางดังกล่าว ขั้นตอนนี้ยังไม่ได้เปลี่ยน workflow เผยแพร่เว็บร้านค้า การ merge โค้ดอย่างเดียวไม่ได้เผยแพร่แอป
+
+ตรวจข้อมูลนำเข้าด้วย `node --test tests/validation.test.mjs` (Node 24 ขึ้นไป) และตรวจการใช้งานด้วย `npx playwright test tests/fieldbook.spec.ts` หลัง `npx playwright install chromium` หากมี Chromium ของระบบ สามารถตั้ง `PLAYWRIGHT_CHROMIUM_EXECUTABLE` เป็นพาธ executable ได้
+
+การนำเข้าปฏิเสธวันที่ที่ไม่มีจริง รหัสว่าง/ซ้ำ จำนวนติดลบ จำนวนนกเป็นเศษส่วน เวลาและภาพที่ผิดรูปแบบ โดยไม่เขียนข้อมูลเดิมทับ
