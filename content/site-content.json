@@ -70,7 +70,7 @@
   "booking": {
     "status": "google_form_request",
     "capacity_per_request": {
-      "min": 1,
+      "min": 2,
       "max": 15
     },
     "primary_days": [
@@ -82,15 +82,17 @@
       {
         "name_th": "KCK Ecology Coffee Walk - จากผืนดินสู่กาแฟหนึ่งถ้วย",
         "name_en": "KCK Ecology Coffee Walk - From Soil to Cup",
-        "price_thb_per_person": 300,
-        "duration_minutes": "60-90",
+        "price_thb_per_person": 500,
+        "duration_minutes": "210",
         "includes": [
           "guided ecology coffee walk",
-          "Taste 3 processes from drip bags: Washed, Honey, Natural",
-          "KCK Discovery Set: 3 drip bags / 3 processes",
-          "4x6 guide"
+          "Taste 3 processes: Washed, Honey, Natural",
+          "set meal and beverage",
+          "KCK Discovery Set: 3 take-home drip bags / 3 processes"
         ],
-        "minimum_group_equivalent": 4
+        "minimum_group_equivalent": 2,
+        "start_time_approx": "09:00",
+        "guide_pdf": "assets/activities/ecology/kck-ecology-coffee-walk-guide.pdf"
       }
     ],
     "transport": [
@@ -109,7 +111,7 @@
     },
     "notice_th": "การส่งแบบฟอร์มเป็นคำขอจอง KCK จะติดต่อกลับเพื่อยืนยันวัน เวลา ราคา และรายละเอียด",
     "notice_en": "Submitting the form is a booking request. KCK will contact you to confirm the date, time, price, and details.",
-    "minimum_charge_thb_per_round": 1200,
+    "minimum_charge_thb_per_round": 1000,
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeH-NXs3wPhU0rDDmhLbYch8k0r_8BeXvC0YlAs5EUI5VLSCg/viewform",
     "capacity_policy_th": "ไม่เกิน 15 คน/วัน ต้องรอ KCK ตรวจสอบจำนวนที่ว่างและยืนยัน",
     "capacity_policy_en": "Up to 15 guests per day, subject to KCK checking availability and confirming."
