@@ -1,9 +1,7 @@
-# KCK Coffee & Stories prototype
+# KCK forest-shop development source
 
-The static GitHub Pages entry is `/shop.html`. Images are illustrative, prices are historical references, and payment/order submission are not connected. Existing homepage and booking are retained.
+The customer storefront is `/index.html#coffee`; the story is `/index.html#story`. Both `/shop/` and `/shop.html` redirect to the current storefront.
 
-The compiled assets under `assets/forest-shop` run without a build. Relative image paths prevent 404s under the repository subpath.
+The old public `/prototypes/forest-shop/index.html` URL now redirects to the current storefront, rather than trying to load raw JSX on GitHub Pages.
 
-Before commercial launch: confirm prices, approved product photos and store/contact links. Booking URL is inherited; receiving submissions is not tested.
-
-React source is retained here for editing. From this directory run `npm ci`, then `npm run dev` or `npm run build`. Asset preparation copies the shared repository assets into the Vite public directory automatically. Vite emits `dist/client`; publish that built directory separately when replacing the checked-in static version.
+React source remains here. Run `npm ci` and `npm run dev` (or `npx vite` if there is no dev script), then open `/dev.html` on the local Vite server. Build with `npx vite build`; the HTML build entry is now `dev.html`, emitted as `dev.html` inside the configured output directory. Use that file when previewing or explicitly packaging the prototype. Do not publish raw `src/main.jsx` or replace the live storefront with historical prototype pricing/payment behavior.
